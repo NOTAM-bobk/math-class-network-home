@@ -48,8 +48,6 @@ function formatCss(css) {
     } else if (ch === "{") {
       depth += 1;
     } else if (ch === "}") {
-      depth += 1;
-    } else if (ch === "}") {
       depth -= 1;
       if (depth === 0) out += "\n";
     }
